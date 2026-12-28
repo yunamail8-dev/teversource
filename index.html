@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>永源能科｜生質能源整合與廚餘資源化解決方案</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='10' fill='%23153E30'/%3E%3Cpath d='M18 7C12.2 10.6 9.5 16.5 11.4 22.1C12.6 25.5 15.8 28 19.6 28C24.7 28 28.4 23.4 27.6 18.2C26.9 13.7 22.9 10.1 18 7Z' fill='%231BAE70'/%3E%3Cpath d='M14.5 23.5C15.8 18.6 18.8 14.9 23.2 12.6' stroke='%23FFFFFF' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <!-- 頂部聯絡資訊列 -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span class="top-bar-note">生質能源整合服務商｜廚餘資源化與企業減碳轉型夥伴</span>
+      <div class="top-bar-contact">
+        <a href="mailto:service@teversource.com">信箱：service@teversource.com</a>
+        <a href="tel:0423376446">電話：04-23376446</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 主導覽列 -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="index.html" aria-label="永源能科首頁">
+        <img src="https://teversource.com/wp-content/uploads/2024/01/logo-1.jpg" alt="永源能科 Eversource">
+      </a>
+
+      <nav class="main-nav" aria-label="主選單">
+        <div class="nav-item">
+          <a class="nav-link is-active" href="index.html">首頁</a>
+        </div>
+        <div class="nav-item">
+          <a class="nav-link is-new" href="food-waste.html">廚餘資源化</a>
+        </div>
+        <div class="nav-item">
+          <a class="nav-link" href="https://teversource.com/enterprise-solutions/" target="_blank" rel="noopener noreferrer">企業解決方案 ▾</a>
+          <div class="dropdown-menu">
+            <a class="is-highlight" href="food-waste.html">廚餘資源化專區（新）</a>
+            <a href="https://teversource.com/steam/" target="_blank" rel="noopener noreferrer">汽電共生專案</a>
+            <a href="https://teversource.com/energetic/" target="_blank" rel="noopener noreferrer">創能方案</a>
+            <a href="https://teversource.com/energy-management-platform/" target="_blank" rel="noopener noreferrer">能源管理平台</a>
+            <a href="https://teversource.com/actualcase/" target="_blank" rel="noopener noreferrer">實際案例</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a class="nav-link" href="https://teversource.com/product-information/" target="_blank" rel="noopener noreferrer">產品資訊 ▾</a>
+          <div class="dropdown-menu">
+            <a href="https://teversource.com/gasifier/" target="_blank" rel="noopener noreferrer">氣化爐系列</a>
+            <a href="https://teversource.com/prevention/" target="_blank" rel="noopener noreferrer">污染防治設備</a>
+            <a href="https://teversource.com/rd-application/" target="_blank" rel="noopener noreferrer">研發應用</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a class="nav-link" href="https://teversource.com/news-2/" target="_blank" rel="noopener noreferrer">最新消息</a>
+        </div>
+        <div class="nav-item">
+          <a class="nav-link" href="https://teversource.com/about/" target="_blank" rel="noopener noreferrer">關於我們</a>
+        </div>
+        <a class="btn btn-primary btn-sm" href="contact.html">聯絡我們</a>
+      </nav>
+
+      <button class="mobile-menu-toggle" type="button" aria-label="開啟選單" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="index.html">首頁</a>
+      <a href="food-waste.html">廚餘資源化（新專區）</a>
+      <a href="https://teversource.com/enterprise-solutions/" target="_blank" rel="noopener noreferrer">企業解決方案</a>
+      <a href="https://teversource.com/product-information/" target="_blank" rel="noopener noreferrer">產品資訊</a>
+      <a href="https://teversource.com/news-2/" target="_blank" rel="noopener noreferrer">最新消息</a>
+      <a href="https://teversource.com/about/" target="_blank" rel="noopener noreferrer">關於我們</a>
+      <a class="btn btn-primary" href="contact.html?type=food-waste">聯絡我們／評估表單</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero 輪播：第 1 張固定為新增的「廚餘資源化」，第 2-5 張保留原站 4 張真實主視覺 -->
+    <section class="hero-carousel" aria-label="首頁主視覺輪播">
+      <div class="hero-track">
+        <!-- Slide 1：廚餘資源化（商業重新打光設計版真實機台主視覺，左文右機零遮擋） -->
+        <article class="hero-slide hero-slide-foodwaste is-active" aria-hidden="false">
+          <img class="hero-slide-bg hero-slide-bg-machine" src="assets/hero-machine-designed.jpg" alt="永源能科 高效廚餘資源化系統" fetchpriority="high" decoding="async">
+          <div class="hero-overlay"></div>
+          <div class="container hero-content hero-content-split">
+            <p class="hero-eyebrow">新業務專區 ｜ 合作評估開放中</p>
+            <h1>廚餘處理與<br>資源再利用方案</h1>
+            <p class="hero-desc">
+              永源能科為餐飲、團膳、食品加工與通路業者提供廚餘資源化合作及系統建置評估，把廚餘轉化為能源、資源與 ESG 減碳價值。
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-light btn-lg" href="food-waste.html">了解廚餘資源化 →</a>
+              <a class="btn btn-outline-light btn-lg" href="contact.html?type=food-waste">留下物料評估</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 2：原站 Hero 1（採用設計版永源能科餐廚垃圾車主視覺，左文右車系列統一） -->
+        <article class="hero-slide hero-slide-truck" aria-hidden="true">
+          <img class="hero-slide-bg hero-slide-bg-machine" src="assets/hero-truck-designed.jpg" alt="永源能科 餐廚垃圾車｜這世界上沒有垃圾，只有不會再利用的人" decoding="async">
+          <div class="hero-overlay"></div>
+          <div class="container hero-content hero-content-split">
+            <p class="hero-eyebrow">循環經濟 ｜ 資源永續</p>
+            <h2>這世界上沒有垃圾<br>只有不會再利用的人</h2>
+            <p class="hero-desc">換個想法，賦予新生，讓資源延續<br>不是垃圾，只是放錯地方的資源</p>
+            <div class="hero-actions">
+              <a class="btn btn-outline-light btn-lg" href="#core-business">了解核心業務 →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 3：原站 Hero 2 -->
+        <article class="hero-slide" aria-hidden="true">
+          <img class="hero-slide-bg" src="https://teversource.netlify.app/hero-banner-esg.png" alt="能源再生，生生不息" decoding="async">
+          <div class="hero-overlay"></div>
+          <div class="container hero-content">
+            <p class="hero-eyebrow">ESG 永續 ｜ 能源轉型</p>
+            <h2>能源再生，生生不息</h2>
+            <p class="hero-desc">能源再生為我們帶來無限可能<br>共同守護地球這片珍貴的家園</p>
+            <div class="hero-actions">
+              <a class="btn btn-outline-light btn-lg" href="#core-business">企業解決方案 →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 4：原站 Hero 3 -->
+        <article class="hero-slide" aria-hidden="true">
+          <img class="hero-slide-bg" src="https://teversource.netlify.app/hero-banner-cchp.png" alt="冷熱電聯產，高效循環" decoding="async">
+          <div class="hero-overlay"></div>
+          <div class="container hero-content">
+            <p class="hero-eyebrow">核心技術 ｜ CCHP 系統</p>
+            <h2>冷熱電聯產，高效循環</h2>
+            <p class="hero-desc">整合電力、熱能與製冷<br>讓能源使用效率提升至 80% 以上</p>
+            <div class="hero-actions">
+              <a class="btn btn-outline-light btn-lg" href="#cchp-system">產品與設備 →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 5：原站 Hero 4 -->
+        <article class="hero-slide" aria-hidden="true">
+          <img class="hero-slide-bg" src="https://teversource.netlify.app/hero-banner-carbon.png" alt="海洋藍碳，生態修復" decoding="async">
+          <div class="hero-overlay"></div>
+          <div class="container hero-content">
+            <p class="hero-eyebrow">負碳技術 ｜ 產學接軌</p>
+            <h2>海洋藍碳，生態修復</h2>
+            <p class="hero-desc">產學接軌，研發藝術化碳匯魚礁<br>將碳封存於蔚藍深海</p>
+            <div class="hero-actions">
+              <a class="btn btn-outline-light btn-lg" href="https://teversource.com/public-welfare-project/" target="_blank" rel="noopener noreferrer">ESG 永續投資 →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <button class="hero-arrow hero-prev" type="button" aria-label="上一張投影片">‹</button>
+      <button class="hero-arrow hero-next" type="button" aria-label="下一張投影片">›</button>
+
+      <div class="hero-controls">
+        <div class="container hero-controls-inner">
+          <div class="hero-dots" aria-label="選擇輪播投影片">
+            <button class="hero-dot is-active" type="button" data-slide-to="0" aria-label="第 1 張：廚餘資源化"></button>
+            <button class="hero-dot" type="button" data-slide-to="1" aria-label="第 2 張：資源延續"></button>
+            <button class="hero-dot" type="button" data-slide-to="2" aria-label="第 3 張：能源再生"></button>
+            <button class="hero-dot" type="button" data-slide-to="3" aria-label="第 4 張：冷熱電聯產"></button>
+            <button class="hero-dot" type="button" data-slide-to="4" aria-label="第 5 張：海洋藍碳"></button>
+          </div>
+          <div class="hero-progress-wrap" aria-hidden="true">
+            <div class="hero-progress-bar" id="hero-progress-bar"></div>
+          </div>
+          <span class="hero-counter" id="hero-counter">01 / 05</span>
+        </div>
+      </div>
+
+      <!-- 原站招牌底部純白弧形波浪切割 -->
+      <svg class="hero-wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,92 C280,68 460,12 690,14 C930,16 1140,78 1440,66 L1440,120 L0,120 Z" fill="#FFFFFF"/>
+      </svg>
+    </section>
+
+    <!-- 品牌關鍵數據信任帶（銜接 Hero 波浪，提升 B2B 第一眼信任感） -->
+    <div class="metrics-wrap">
+      <div class="container">
+        <div class="metrics-bar reveal" aria-label="永源能科核心能量指標">
+          <div class="metric-cell">
+            <span class="metric-value">200<small>噸／日</small></span>
+            <span class="metric-label">廚餘資源化規劃量能（示意）</span>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-value">80%<small>+</small></span>
+            <span class="metric-label">CCHP 綜合能源效率目標</span>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-value">800–1100<small>°C</small></span>
+            <span class="metric-label">高溫缺氧氣化裂解反應區間</span>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-value">1<small>站式</small></span>
+            <span class="metric-label">物料評估至系統建置整合服務</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CCHP 5 步驟互動區塊（完整沿用原站真實文案與綠系互動視覺） -->
+    <section class="section" id="cchp-system">
+      <div class="container reveal">
+        <div class="section-head">
+          <span class="section-kicker">INTERACTIVE FLOW</span>
+          <h2>汽電共生與資源化整合系統 (CCHP)</h2>
+          <p>點擊下方流程節點，深入瞭解生物質如何以零廢棄、高效能的科技轉換為企業所需的綠色動能。</p>
+        </div>
+
+        <div class="cchp-steps" role="tablist" aria-label="CCHP 流程步驟">
+          <button class="cchp-node is-active" type="button" data-step-index="0" role="tab" aria-selected="true">
+            <span class="cchp-node-icon" aria-hidden="true">▱</span>
+            <span class="cchp-node-step">STEP 1</span>
+            <strong>生物質燃料投入</strong>
+            <small>資源化廢棄物</small>
+          </button>
+          <button class="cchp-node" type="button" data-step-index="1" role="tab" aria-selected="false">
+            <span class="cchp-node-icon" aria-hidden="true">♨</span>
+            <span class="cchp-node-step">STEP 2</span>
+            <strong>高溫氣化反應</strong>
+            <small>缺氧裂解熱化學</small>
+          </button>
+          <button class="cchp-node" type="button" data-step-index="2" role="tab" aria-selected="false">
+            <span class="cchp-node-icon" aria-hidden="true">≋</span>
+            <span class="cchp-node-step">STEP 3</span>
+            <strong>合成氣冷凝淨化</strong>
+            <small>除焦油與冷卻系統</small>
+          </button>
+          <button class="cchp-node" type="button" data-step-index="3" role="tab" aria-selected="false">
+            <span class="cchp-node-icon" aria-hidden="true">Ϟ</span>
+            <span class="cchp-node-step">STEP 4</span>
+            <strong>冷熱電聯產 (CCHP)</strong>
+            <small>發電與餘熱回收</small>
+          </button>
+          <button class="cchp-node" type="button" data-step-index="4" role="tab" aria-selected="false">
+            <span class="cchp-node-icon" aria-hidden="true">♻</span>
+            <span class="cchp-node-step">STEP 5</span>
+            <strong>底灰炭匯再利用</strong>
+            <small>負碳碳匯魚礁</small>
+          </button>
+        </div>
+
+        <div class="cchp-detail-card" role="tabpanel">
+          <div class="cchp-detail-icon" id="cchp-detail-icon" aria-hidden="true">▱</div>
+          <div>
+            <span class="cchp-detail-badge" id="cchp-detail-step">STEP 1</span>
+            <h3 id="cchp-detail-title">1. 生物質燃料投入</h3>
+            <p id="cchp-detail-desc">收集各類有機廢棄物（如農林剩餘資材、疏伐漂流木、果殼、木業廢料等）。經由破碎、乾燥與篩選，製成規格化生物質固體燃料，落實資源循環第一步。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 核心業務 3 欄等高卡片（重整原站左長右短失衡的三欄舊區） -->
+    <section class="section section-soft" id="core-business">
+      <div class="container reveal">
+        <div class="section-head">
+          <span class="section-kicker">CORE BUSINESS</span>
+          <h2>核心業務與整合方案</h2>
+          <p>從廚餘資源化到高溫氣化汽電共生，為企業打造兼顧環保合規與能源轉型的永續方案。</p>
+        </div>
+
+        <div class="card-grid-3">
+          <article class="service-card is-featured">
+            <span class="card-badge">本次新增主軸</span>
+            <div class="card-icon" aria-hidden="true">♻</div>
+            <h3>廚餘資源化</h3>
+            <p>從廚餘來源、物料條件到後端資源化與能源再利用，協助企業評估合適的處理或系統建置方案。</p>
+            <a class="btn btn-primary" href="food-waste.html">查看廚餘方案 →</a>
+          </article>
+
+          <article class="service-card">
+            <div class="card-icon" aria-hidden="true">Ϟ</div>
+            <h3>冷熱電聯產 (CCHP)</h3>
+            <p>整合電力、熱能與製冷系統，透過餘熱回收將綜合能源使用效率提升至 80% 以上，協助企業達成減碳與轉型目標。</p>
+            <a class="btn btn-outline" href="https://teversource.com/steam/" target="_blank" rel="noopener noreferrer">MORE →</a>
+          </article>
+
+          <article class="service-card">
+            <div class="card-icon" aria-hidden="true">♨</div>
+            <h3>生質物能／整廠建置</h3>
+            <p>提供大規模工廠與區域型高溫氣化爐、污染防治設備與一站式整廠建置服務，落實廢棄物資源化。</p>
+            <a class="btn btn-outline" href="https://teversource.com/product-information/" target="_blank" rel="noopener noreferrer">MORE →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 實績影音（Lite YouTube 點擊才載入，告別黑框與載入慢） -->
+    <section class="section" id="videos">
+      <div class="container reveal">
+        <div class="section-head">
+          <span class="section-kicker">FEATURED VIDEOS</span>
+          <h2>氣化爐與汽電共生實績影音</h2>
+          <p>精選試車點火、廠區運作與燃氣實況紀錄，點擊封面即可直接觀看。</p>
+        </div>
+
+        <div class="video-grid-3">
+          <article class="video-card">
+            <div class="yt-lite" data-yt-id="MaSXfBDLlKI" data-yt-title="台灣最大生質能氣化爐試車點火-永源能科">
+              <img src="https://i.ytimg.com/vi/MaSXfBDLlKI/hqdefault.jpg" alt="台灣最大生質能氣化爐試車點火" loading="lazy">
+              <button class="yt-play-btn" type="button" aria-label="播放影片：台灣最大生質能氣化爐試車點火">▶</button>
+            </div>
+            <div class="video-body">
+              <h3>台灣最大生質能氣化爐試車點火－永源能科</h3>
+              <a class="video-ext-link" href="https://www.youtube.com/watch?v=MaSXfBDLlKI" target="_blank" rel="noopener noreferrer">前往 YouTube 觀看 ↗</a>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <div class="yt-lite" data-yt-id="T48TwwmeqnM" data-yt-title="汽電共生廠實際案例">
+              <img src="https://i.ytimg.com/vi/T48TwwmeqnM/hqdefault.jpg" alt="汽電共生廠實際案例" loading="lazy">
+              <button class="yt-play-btn" type="button" aria-label="播放影片：汽電共生廠實際案例">▶</button>
+            </div>
+            <div class="video-body">
+              <h3>汽電共生廠實際案例</h3>
+              <a class="video-ext-link" href="https://www.youtube.com/watch?v=T48TwwmeqnM" target="_blank" rel="noopener noreferrer">前往 YouTube 觀看 ↗</a>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <div class="yt-lite" data-yt-id="-5y0B19XIlk" data-yt-title="氣化爐處理不同的廢棄物燃燒色彩呈現">
+              <img src="https://i.ytimg.com/vi/-5y0B19XIlk/hqdefault.jpg" alt="氣化爐處理不同的廢棄物燃燒色彩呈現" loading="lazy">
+              <button class="yt-play-btn" type="button" aria-label="播放影片：氣化爐處理不同的廢棄物燃燒色彩呈現">▶</button>
+            </div>
+            <div class="video-body">
+              <h3>氣化爐處理不同的廢棄物燃燒色彩呈現</h3>
+              <a class="video-ext-link" href="https://www.youtube.com/watch?v=-5y0B19XIlk" target="_blank" rel="noopener noreferrer">前往 YouTube 觀看 ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 最新消息（依需求：文章部分直接連回原站 teversource.com） -->
+    <section class="section section-soft" id="news">
+      <div class="container reveal">
+        <div class="section-head">
+          <span class="section-kicker">LATEST NEWS</span>
+          <h2>最新消息與技術文章</h2>
+          <p>掌握永源能科最新建廠進度、碳匯魚礁產學應用與能源技術解析（點擊卡片開啟原文）。</p>
+        </div>
+
+        <div class="news-grid">
+          <a class="news-card" href="https://teversource.com/public-welfare-project/" target="_blank" rel="noopener noreferrer">
+            <div class="news-thumb">
+              <img src="https://teversource.com/wp-content/uploads/2025/07/fff-2.png" alt="轉廢為寶 藝術化碳匯魚礁" loading="lazy">
+            </div>
+            <div class="news-body">
+              <h3>轉廢為寶 藝術化碳匯魚礁</h3>
+              <p>「海廢清除後該怎麼辦？」國立東華大學能源科技中心與合作團隊共同推動藝術化碳匯魚礁實踐……</p>
+              <span class="news-more">閱讀更多 »</span>
+            </div>
+          </a>
+
+          <a class="news-card" href="https://teversource.com/%e5%90%88%e6%88%90%e6%b0%a3%e5%9c%a8%e7%99%bc%e7%86%b1%e9%87%8f%e5%8f%8a%e7%99%bc%e9%9b%bb%e6%95%88%e7%8e%87%e7%9a%84%e6%87%89%e7%94%a8%e8%a7%a3%e6%9e%90/" target="_blank" rel="noopener noreferrer">
+            <div class="news-thumb">
+              <img src="https://teversource.com/wp-content/uploads/2025/04/a111.jpg" alt="合成氣在發熱量及發電效率的應用解析" loading="lazy">
+            </div>
+            <div class="news-body">
+              <h3>合成氣在發熱量及發電效率的應用解析</h3>
+              <p>在追求綠色能源與資源高效利用的趨勢下，深入解析合成氣熱值特性與發電效率表現……</p>
+              <span class="news-more">閱讀更多 »</span>
+            </div>
+          </a>
+
+          <a class="news-card" href="https://teversource.com/%e5%bb%ba%e5%bb%a0%e8%8a%b1%e7%b5%ae%e4%ba%8c/" target="_blank" rel="noopener noreferrer">
+            <div class="news-thumb">
+              <img src="https://teversource.com/wp-content/uploads/2024/09/LINE_ALBUM_%E9%9B%86%E8%A3%9D%E7%AE%B1%E8%99%9F%EF%BC%9AFCIU9686674_240912_9.webp" alt="建廠花絮二" loading="lazy">
+            </div>
+            <div class="news-body">
+              <h3>建廠花絮二</h3>
+              <p>冷凝氣與冷凝島安裝、發電機與鍋爐現場紀實，紀錄系統建置關鍵進度……</p>
+              <span class="news-more">閱讀更多 »</span>
+            </div>
+          </a>
+
+          <a class="news-card" href="https://teversource.com/%e5%86%b7%e9%9b%bb%e8%81%af%e7%94%a2%e6%87%89%e7%94%a8%e6%96%bc%e5%8f%b0%e7%81%a3%e5%b7%a5%e5%bb%a0%e7%9a%84%e6%95%88%e7%9b%8a%e5%88%86%e6%9e%90/" target="_blank" rel="noopener noreferrer">
+            <div class="news-thumb">
+              <img src="https://teversource.com/wp-content/uploads/2024/12/ac311ccd-719b-4586-ae6f-e6e8a5208610.webp" alt="冷電聯產應用於台灣工廠的效益分析" loading="lazy">
+            </div>
+            <div class="news-body">
+              <h3>冷電聯產應用於台灣工廠的效益分析</h3>
+              <p>探討冷電聯產系統在台灣工廠的應用背景、能源節省與碳排降低效益……</p>
+              <span class="news-more">閱讀更多 »</span>
+            </div>
+          </a>
+
+          <a class="news-card" href="https://teversource.com/%e7%94%9f%e7%89%a9%e8%b3%aa%e9%ab%98%e6%ba%ab%e6%b0%a3%e5%8c%96%e6%8a%80%e8%a1%93%ef%bc%9a%e9%82%81%e5%90%91%e8%83%bd%e6%ba%90%e6%b0%b8%e7%ba%8c%e7%9a%84%e6%9c%aa%e4%be%86/" target="_blank" rel="noopener noreferrer">
+            <div class="news-thumb">
+              <img src="https://teversource.com/wp-content/uploads/2024/11/a1-1.png" alt="生物質高溫氣化技術：邁向能源永續的未來" loading="lazy">
+            </div>
+            <div class="news-body">
+              <h3>生物質高溫氣化技術：邁向能源永續的未來</h3>
+              <p>隨著全球淨零趨勢推進，探討高溫氣化技術如何協助企業落實能源永續……</p>
+              <span class="news-more">閱讀更多 »</span>
+            </div>
+          </a>
+
+          <a class="news-card" href="https://teversource.com/%e7%94%9f%e7%89%a9%e8%b3%aa%e8%83%bd%e6%ba%90%ef%bc%9a%e5%af%a6%e7%8f%be%e9%9b%b6%e5%bb%a2%e6%a3%84%e7%9a%84%e7%b6%a0%e8%89%b2%e9%9d%a9%e5%91%bd/" target="_blank" rel="noopener noreferrer">
+            <div class="news-thumb">
+              <img src="https://teversource.com/wp-content/uploads/2024/11/a1.png" alt="生物質能源：實現零廢棄的綠色革命" loading="lazy">
+            </div>
+            <div class="news-body">
+              <h3>生物質能源：實現零廢棄的綠色革命</h3>
+              <p>在當今追求可持續發展的時代，了解生物質能源如何推動零廢棄循環經濟……</p>
+              <span class="news-more">閱讀更多 »</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="news-footer-cta">
+          <a class="btn btn-outline" href="https://teversource.com/news-2/" target="_blank" rel="noopener noreferrer">前往原站瀏覽更多消息 →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 頁面收尾轉換 CTA -->
+    <section class="cta-band">
+      <div class="container cta-band-inner">
+        <div>
+          <h2>有固定廚餘或食品剩餘物處理需求？</h2>
+          <p>提供物料所在地、種類與預估量，永源能科團隊將協助您進行初步合作評估。</p>
+        </div>
+        <div class="cta-band-actions">
+          <a class="btn btn-light btn-lg" href="contact.html?type=food-waste">送出合作評估</a>
+          <a class="btn btn-outline-light btn-lg" href="food-waste.html">查看廚餘資源化專區</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <nav class="footer-nav-bar" aria-label="頁尾導覽">
+        <a href="index.html">首頁</a>
+        <a href="food-waste.html">廚餘資源化</a>
+        <a href="https://teversource.com/about/" target="_blank" rel="noopener noreferrer">關於我們</a>
+        <a href="https://teversource.com/enterprise-solutions/" target="_blank" rel="noopener noreferrer">企業解決方案</a>
+        <a href="https://teversource.com/product-information/" target="_blank" rel="noopener noreferrer">產品資訊</a>
+        <a href="https://teversource.com/rd-application/" target="_blank" rel="noopener noreferrer">研發應用</a>
+        <a href="https://teversource.com/news-2/" target="_blank" rel="noopener noreferrer">最新消息</a>
+        <a href="contact.html">聯絡我們</a>
+      </nav>
+
+      <div class="footer-grid">
+        <a class="footer-logo" href="index.html" aria-label="返回永源能科首頁">
+          <img src="https://teversource.com/wp-content/uploads/2024/01/logo-1.jpg" alt="永源能科 Eversource">
+        </a>
+        <div class="footer-info">
+          <p><strong>Email：</strong><a href="mailto:service@teversource.com">service@teversource.com</a></p>
+          <p><strong>總公司：</strong>桃園市桃園區經國一路90號4樓</p>
+          <p><strong>研發中心：</strong>南投縣南投市南崗三路10號</p>
+          <p><strong>TEL：</strong>04-23376446 ｜ <strong>FAX：</strong>049-2250400</p>
+        </div>
+        <div class="footer-copy">
+          Copyright © 2026 永源能科 – 生質能源整合服務商
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-sticky-bar" aria-label="手機快捷操作">
+    <a class="sticky-btn sticky-primary" href="contact.html?type=food-waste">填表評估</a>
+    <a class="sticky-btn sticky-line" href="https://line.me/" target="_blank" rel="noopener noreferrer">LINE 傳照洽詢</a>
+  </div>
+
+  <script src="assets/site.js"></script>
+</body>
+</html>
