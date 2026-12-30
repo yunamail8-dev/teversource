@@ -1654,6 +1654,37 @@ summary:focus-visible {
   border-color: var(--cchp-border);
 }
 
+.line-qr-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.55rem;
+  background: #ffffff;
+  border: 1px solid var(--cchp-border);
+  border-radius: var(--radius-sm);
+  padding: 0.9rem;
+  margin: 1rem 0;
+  box-shadow: 0 4px 14px rgba(20, 38, 28, 0.05);
+}
+
+.line-qr-box img {
+  width: 156px;
+  height: 156px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.line-qr-box span {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--deep-green);
+}
+
+.line-qr-box a {
+  color: var(--brand-green-dark);
+  text-decoration: underline;
+}
+
 /* ---------- Footer ---------- */
 .site-footer {
   background: #f3f7f5;
